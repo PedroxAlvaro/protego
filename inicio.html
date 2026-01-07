@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inicio — Protego</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+<div id="particles-bg"></div>
+
+<header>
+    <h1>PROTEGO
+    <nav>
+        <a href="inicio.html">Inicio</a>
+    <a href="generador.html">Generador</a>
+    <a href="consejos.html">Consejos</a>
+    <a href="opiniones.html">Opiniones</a>
+    <a href="contacto.html">Contacto</a>
+
+    </nav>
+</header>
+
+<main>
+
+    <!--HERO-->
+    <section class="hero">
+        <div class="hero-text">
+            <h2>Bienvenido a Fortaleza Digital</h2>
+            <p>
+                La plataforma diseñada para crear y ayudar a comprender la importancia de las contraseñas seguras.
+            </p>
+            <a href="generador.html" class="btn hero-btn">Comenzar ahora</a>
+        </div>
+
+        <!-- Figura 3D creada con CSS -->
+        <div class="hero-graphic"></div>
+    </section>
+
+    <!--SOBRE EL PROYECTO -->
+    <section class="card">
+        <h2>¿Qué es Fortaleza Digital?</h2>
+        <p>
+            “Fortaleza Digital” Es un proyecto académico orientado a brindar una herramienta para los estudiantes de la Universidad Nacional Multidisciplinaria “Ricardo Morales Avilés”, 
+            Facilitando información de como pueden crear una contraseña segura y como evitar que descifren sus contraseñas enseñándoles como son vulnerables.
+        </p>
+    </section>
+
+    
+    <section class="card">
+        <h2>Visión</h2>
+        <p>
+            Con PROTEGO aspiramos a convertirnos en una plataforma líder en protección de datos y seguridad siendo accesibles para todos en general.
+            Como objetivos queremos ofrecer a los usuarios maneras de como pueden crear una contraseña que cumpla con la seguridad adecuada y también mostrarles maneras de como pueden evitar un robo de contraseña
+        </p>
+     
+        <p>
+            Queremos que todos puedan informarse para proteger su datos personales al tener una contraseña que cumpla con la seguridad adecuada.
+            Con esta pagina web  queremos impulsar el desarrollo constante , la innovación responsable y una buena experiencia que destaque por la calidad y su simplicidad.
+        </p>
+
+        <p>
+            Al realizar esto queremos dar soluciones , aumentar el nivel de seguridad personal en el mundo digital de cada usuario y 
+            inspirarles confianza a cada uno de ellos.
+        </p>
+    </section>
+</main>
+
+    </section>
+
+
+    <!--IMPORTANCIA-->
+    <section class="card">
+        <h2>¿Por qué es importante una contraseña segura?</h2>
+        <p> 
+            <li>Protege tu información personal</li>
+            <li>Reduce el riesgo de robo de identidad y fraudes.</li>
+            <li>Defensa contra ataques automatizados.</li>
+            <li>Evita el chantaje digital.</li>
+    </p>
+    </section>
+
+    <!--OBJETIVOS-->
+    <section class="card">
+        <h2>Objetivos del Proyecto</h2>
+        <p> 
+            <li>Implementar un generador de contraseñas.</li>
+            <li>Concientizar sobre prácticas seguras en el manejo de datos personales.</li>
+            <li>Proveer una herramienta rápida, eficiente y accesible.</li>
+            <li>Ayudar a los usuarios con consejos sobre porque es importante una contraseña segura.</li>
+        </p>
+    </section>
+
+</main>
+
+<footer class="footer-premium">
+    <div class="footer-content">
+        <h3 class="footer-title">PROTEGO</h3>
+
+        <p class="footer-desc">
+            Seguridad moderna, privacidad real y herramientas inteligentes para tu protección digital.
+        </p>
+
+        <p class="footer-credits">
+            © 2025 Fortaleza Digital  
+            Desarrollado con dedicación para la Universidad Nacional Multidisciplinaria Ricardo Morales Avilés
+        </p>
+
+        <p class="footer-dedication">
+            En memoria del Doc. Álvaro José Martínez Espinoza
+             y al amor de mi vida, que esta en el cielo.
+        </p>
+    </div>
+</footer>
+
+<script>
+document.addEventListener("scroll", () => {
+    const header = document.querySelector("header");
+    if (window.scrollY > 20) header.classList.add("scrolled");
+    else header.classList.remove("scrolled");
+});
+</script>
+<script src="https://cdn.jsdelivr.net/npm/tsparticles@3/tsparticles.bundle.min.js"></script>
+
+
+<script src="https://cdn.jsdelivr.net/npm/tsparticles@3/tsparticles.bundle.min.js"></script>
+
+<script>
+tsParticles.load("particles-bg", {
+    background: { color: "transparent" },
+    fpsLimit: 60,
+
+    particles: {
+        number: {
+            value: 40,
+            density: { enable: true, area: 900 }
+        },
+
+        color: { value: "#ffffff" },
+
+        shape: { type: "circle" },
+
+        opacity: {
+            value: 0.15,
+            random: true,
+            animation: {
+                enable: true,
+                speed: 0.3,
+                minimumValue: 0.05
+            }
+        },
+
+        size: {
+            value: 3,
+            random: { enable: true, minimumValue: 0.8 }
+        },
+
+        move: {
+            enable: true,
+            speed: 0.3,
+            random: true,
+            direction: "none",
+            straight: false,
+            outModes: { default: "out" }
+        },
+
+        links: { enable: false }
+    },
+
+    interactivity: {
+        events: {
+            onHover: { enable: false },
+            onClick: { enable: false }
+        }
+    },
+
+    detectRetina: true
+});
+</script>
+
+</script>
+
+</body>
+</html>

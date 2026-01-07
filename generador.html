@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generador de Contraseñas - Fortaleza Digital</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    
+    <div id="particles-bg"></div>
+
+    <header>
+        <h1>PROTEGO</h1>
+        <nav>
+            <a href="inicio.html">Inicio</a>
+            <a href="generador.html">Generador</a>
+            <a href="Consejos.html">Consejos</a>
+            <a href="opiniones.html">Opiniones</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+    </header>
+
+    <main class="contenedor-generador">
+
+        <!-- Resultado -->
+        <div class="resultado-box">
+            <input type="password" id="resultado" placeholder="Tu contraseña aparecerá aquí" readonly>
+        </div>
+
+        <!-- Barra de fortaleza -->
+        <div class="fortaleza">
+            <div id="strength-bar"></div>
+        </div>
+        <p id="strength-text">Fortaleza: —</p>
+
+        <!-- Configuraciones -->
+        <div class="opciones">
+
+            <label class="label">
+                Longitud: <span id="length-value">12</span>
+            </label>
+
+            <input type="range" id="pwd-length" min="4" max="30" value="12">
+
+            <p id="longitud-info" class="info-text">Longitud seleccionada: 12</p>
+
+            <label><input type="checkbox" id="mayus" checked> Incluir mayúsculas</label>
+            <label><input type="checkbox" id="minus" checked> Incluir minúsculas</label>
+            <label><input type="checkbox" id="nums" checked> Incluir números</label>
+            <label><input type="checkbox" id="simbolos" checked> Incluir símbolos</label>
+
+        </div>
+
+        <div class="botones">
+            <button id="btn-generate" class="btn-generar">🔐 Generar</button>
+            <button id="btn-show" class="btn-mostrar">👁️ Mostrar</button>
+            <button id="btn-copy" class="btn-copiar">📋 Copiar</button>
+        </div>
+
+        <p id="msg"></p>
+
+    </main>
+
+    <footer class="footer-premium">
+    <div class="footer-content">
+        <h3 class="footer-title">PROTEGO</h3>
+
+        <p class="footer-desc">
+            Seguridad moderna, privacidad real y herramientas inteligentes para tu protección digital.
+        </p>
+
+        <p class="footer-credits">
+            © 2025 Fortaleza Digital  
+            Desarrollado con dedicación para la Universidad Nacional Multidisciplinaria Ricardo Morales Avilés
+        </p>
+
+        <p class="footer-dedication">
+            En memoria del Doc. Álvaro José Martínez Espinoza
+             y al amor de mi vida, que esta en el cielo.
+        </p>
+    </div>
+</footer>
+
+
+
+    <!-- Script del slider funcionando -->
+    <script>
+    document.addEventListener("DOMContentLoaded", () => {
+
+        const slider = document.getElementById("pwd-length");
+        const lengthValue = document.getElementById("length-value");
+        const longitudInfo = document.getElementById("longitud-info");
+
+        slider.addEventListener("input", () => {
+            lengthValue.textContent = slider.value;
+            longitudInfo.textContent = "Longitud seleccionada: " + slider.value;
+        });
+
+    });
+    </script>
+
+
+    <!-- Script header al hacer scroll -->
+    <script>
+    document.addEventListener("scroll", () => {
+        const header = document.querySelector("header");
+        if (window.scrollY > 20) header.classList.add("scrolled");
+        else header.classList.remove("scrolled");
+    });
+    </script>
+
+
+    <!-- Partículas -->
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles@3/tsparticles.bundle.min.js"></script>
+
+    <script>
+    tsParticles.load("particles-bg", {
+        background: { color: "transparent" },
+        fpsLimit: 60,
+
+        particles: {
+            number: { value: 40, density: { enable: true, area: 900 } },
+            color: { value: "#ffffff" },
+            shape: { type: "circle" },
+
+            opacity: {
+                value: 0.15,
+                random: true,
+                animation: { enable: true, speed: 0.3, minimumValue: 0.05 }
+            },
+
+            size: {
+                value: 3,
+                random: { enable: true, minimumValue: 0.8 }
+            },
+
+            move: {
+                enable: true,
+                speed: 0.3,
+                random: true,
+                direction: "none",
+                straight: false,
+                outModes: { default: "out" }
+            },
+
+            links: { enable: false }
+        },
+
+        interactivity: {
+            events: {
+                onHover: { enable: false },
+                onClick: { enable: false }
+            }
+        },
+
+        detectRetina: true
+    });
+    </script>
+
+    <script src="generador.js"></script>
+
+</body>
+</html>

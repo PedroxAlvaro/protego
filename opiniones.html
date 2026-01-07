@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Opiniones — Fortaleza Digital</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="comentarios.js"></script>
+</head>
+
+<body>
+    
+<div id="particles-bg"></div>
+
+<header>
+    <h1>PROTEGO</h1>
+    <nav>
+        <a href="inicio.html">Inicio</a>
+        <a href="generador.html">Generador</a>
+        <a href="Consejos.html">Consejos</a>
+        <a href="opiniones.html">Opiniones</a>
+        <a href="contacto.html">Contacto</a>
+    </nav>
+</header>
+
+<main>
+    <section class="card comment-container">
+        <h2>Opiniones de Usuarios</h2>
+        <p class="subtext">Comparte tu experiencia o sugerencia.</p>
+
+        <!-- Caja para escribir y publicar -->
+        <div class="comment-box">
+            <input type="text" id="comment-name" placeholder="Tu nombre..." class="comment-name">
+            <textarea id="comment-input" placeholder="Escribe aquí tu opinión..."></textarea>
+            <button id="btn-add" class="btn">Publicar opinión</button>
+        </div>
+
+        <h3 class="counter-title">Comentarios (<span id="counter">0</span>)</h3>
+
+        <div id="comment-list" class="comment-list"></div>
+
+        <div id="pagination" class="pagination"></div>
+    </section>
+</main>
+
+<footer class="footer-premium">
+    <div class="footer-content">
+        <h3 class="footer-title">PROTEGO</h3>
+
+        <p class="footer-desc">
+            Seguridad moderna, privacidad real y herramientas inteligentes para tu protección digital.
+        </p>
+
+        <p class="footer-credits">
+            © 2025 Fortaleza Digital  
+            Desarrollado para la Universidad Nacional Multidisciplinaria Ricardo Morales Avilés
+        </p>
+
+        <p class="footer-dedication">
+            En memoria del Doc. Álvaro José Martínez Espinoza  
+            y al amor de mi vida, que ahora está en el cielo.
+        </p>
+    </div>
+</footer>
+
+<script>
+document.addEventListener("scroll", () => {
+    const header = document.querySelector("header");
+    if (window.scrollY > 20) header.classList.add("scrolled");
+    else header.classList.remove("scrolled");
+});
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/tsparticles@3/tsparticles.bundle.min.js"></script>
+<script>
+tsParticles.load("particles-bg", {
+    background: { color: "transparent" },
+    fpsLimit: 60,
+
+    particles: {
+        number: { value: 40, density: { enable: true, area: 900 } },
+        color: { value: "#ffffff" },
+        shape: { type: "circle" },
+        opacity: {
+            value: 0.15,
+            random: true,
+            animation: { enable: true, speed: 0.3, minimumValue: 0.05 }
+        },
+        size: {
+            value: 3,
+            random: { enable: true, minimumValue: 0.8 }
+        },
+        move: {
+            enable: true,
+            speed: 0.3,
+            random: true,
+            direction: "none",
+            outModes: { default: "out" }
+        },
+        links: { enable: false }
+    },
+
+    interactivity: {
+        events: {
+            onHover: { enable: false },
+            onClick: { enable: false }
+        }
+    },
+
+    detectRetina: true
+});
+</script>
+
+</body>
+</html>

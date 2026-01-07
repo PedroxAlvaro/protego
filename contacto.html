@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - PROTEGO</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    
+
+<div id="particles-bg"></div>
+
+<header>
+    <h1>PROTEGO</h1>
+    <nav>
+        <a href="inicio.html">Inicio</a>
+        <a href="generador.html">Generador</a>
+        <a href="Consejos.html">Consejos</a>
+        <a href="opiniones.html">Opiniones</a>
+        <a href="contacto.html">Contacto</a>
+    </nav>
+</header>
+
+<main class="contacto-container">
+
+    <h2>Contactos</h2>
+    <p class="contacto-descripcion">
+        Si necesitás asistencia, información o quieres comunicarte con nosotros, aquí tienes los contactos del equipo encargado del proyecto.
+    </p>
+
+    <!-- 1 -->
+    <div class="contacto-item">
+        <h3>Pedro René Zamora Cubillo- Ingeniero en Sistemas</h3>
+        <div class="contact-links">
+            <a href="tel:+50558887161">📞 Llamar: +505 5888 7161</a>
+            <a href="mailto:pedrozamoracubilloz@gmail.com">📧 Email: pedrozamoracubilloz@gmail.com</a>
+        </div>
+    </div>
+
+    <!-- 2 -->
+    <div class="contacto-item">
+        <h3>María Mercedes Nicaragua Campos- Psicologa</h3>
+        <div class="contact-links">
+            <a href="tel:+50587125082">📞 Llamar: +505 8712 5082</a>
+            <a href="mailto:marymercycampos@gmail.com">📧 Email: marymercycampos@gmail.com</a>
+        </div>
+    </div>
+
+    <!-- 3 -->
+    <div class="contacto-item">
+        <h3>Scarleth Ivonne Jiménez Ortega- Psicologa</h3>
+        <div class="contact-links">
+            <a href="tel:+50557539768">📞 Llamar: +505 5753 9768</a>
+            <a href="mailto:Jimenezortegascar@gmail.com">📧 Email: Jimenezortegascar@gmail.com</a>
+        </div>
+    </div>
+
+</main>
+
+<footer class="footer-premium">
+    <div class="footer-content">
+        <h3 class="footer-title">PROTEGO</h3>
+
+        <p class="footer-desc">
+            Seguridad moderna, privacidad real y herramientas inteligentes para tu protección digital.
+        </p>
+
+        <p class="footer-credits">
+            © 2025 Fortaleza Digital  
+            Desarrollado con dedicación para la Universidad Nacional Multidisciplinaria Ricardo Morales Avilés
+        </p>
+
+        <p class="footer-dedication">
+            En memoria del Doc. Álvaro José Martínez Espinoza
+             y al amor de mi vida, que esta en el cielo.
+        </p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/tsparticles@3/tsparticles.bundle.min.js"></script>
+
+<script>
+tsParticles.load("particles-bg", {
+    background: { color: "transparent" },
+    fpsLimit: 60,
+    particles: {
+        number: { value: 40, density: { enable: true, area: 900 }},
+        color: { value: "#ffffff" },
+        shape: { type: "circle" },
+        opacity: { value: 0.15, random: true,
+            animation: { enable: true, speed: 0.3, minimumValue: 0.05 }
+        },
+        size: { value: 3, random: { enable: true, minimumValue: 0.8 }},
+        move: {
+            enable: true, speed: 0.3, random: true,
+            direction: "none", straight: false,
+            outModes: { default: "out" }
+        },
+        links: { enable: false }
+    },
+    interactivity: { events: { onHover: { enable: false }, onClick: { enable: false }}},
+    detectRetina: true
+});
+</script>
+
+</body>
+</html>

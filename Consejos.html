@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visión - Fortaleza Digital</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    
+<div id="particles-bg"></div>
+
+<header>
+    <h1>PROTEGO</h1>
+    <nav>
+        <a href="inicio.html">Inicio</a>
+        <a href="generador.html">Generador</a>
+        <a href="Consejos.html">Consejos</a>
+        <a href="opiniones.html">Opiniones</a>
+        <a href="contacto.html">Contacto</a>
+    </nav>
+</header>
+
+<main>
+    <section class="card">
+        <h2>Qué NO debes hacer</h2>
+        <p>
+            Evita usar contraseñas obvias como tu nombre, fecha de nacimiento, número de carnet o la palabra "contraseña". 
+        No compartas tus credenciales con amigos ni familiares, ni las anotes en papel o archivos sin seguridad. 
+        Tampoco uses la misma contraseña en varias plataformas, ya que si una se compromete, todas estarán en riesgo.
+     </p>
+    </section>
+
+    
+      <section class="card">
+        <h2>Cómo pueden robar tus datos o contraseñas</h2>
+        <p>Los ciberdelincuentes pueden acceder a tus cuentas mediante técnicas como phishing, donde te engañan con correos o enlaces falsos, 
+        malware que registra tus datos, o mediante filtraciones de bases de datos de servicios en línea. 
+        Usar contraseñas débiles facilita enormemente estos ataques.
+           </p>
+    </section>
+
+     <section class="card">
+        <h2>Cómo evitar que roben tus datos</h2>
+        <p> Protege tus cuentas siguiendo buenas prácticas de seguridad: usa contraseñas fuertes y únicas, 
+        activa la verificación en dos pasos (2FA) cuando sea posible, y mantén tu dispositivo libre de software sospechoso. 
+        Además, desconfía de correos, mensajes o enlaces desconocidos que soliciten tus credenciales.
+   
+           </p>
+    </section>
+
+    <section class="card">
+     
+         <h2>Buenas prácticas</h2>
+    <ul>
+        <li>Crea contraseñas largas y complejas.</li>
+        <li>No compartas tus contraseñas ni las reutilices.</li>
+        <li>Actualiza tus contraseñas periódicamente.</li>
+        <li>Usa verificación en dos pasos siempre que puedas.</li>
+        <li>Evita hacer clic en enlaces sospechosos o desconocidos.</li>
+        <li>Utiliza gestores de contraseñas confiables para almacenarlas de manera segura.</li>
+    </ul>
+       
+</main>
+
+<footer class="footer-premium">
+    <div class="footer-content">
+        <h3 class="footer-title">PROTEGO</h3>
+
+        <p class="footer-desc">
+            Seguridad moderna, privacidad real y herramientas inteligentes para tu protección digital.
+        </p>
+
+        <p class="footer-credits">
+            © 2025 Fortaleza Digital  
+            Desarrollado con dedicación para la Universidad Nacional Multidisciplinaria Ricardo Morales Avilés
+        </p>
+
+        <p class="footer-dedication">
+            En memoria del Doc. Álvaro José Martínez Espinoza
+             y al amor de mi vida, que esta en el cielo.
+        </p>
+    </div>
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/tsparticles@3/tsparticles.bundle.min.js"></script>
+
+<script>
+tsParticles.load("particles-bg", {
+    background: { color: "transparent" },
+    fpsLimit: 60,
+
+    particles: {
+        number: {
+            value: 40,
+            density: { enable: true, area: 900 }
+        },
+
+        color: { value: "#ffffff" },
+
+        shape: { type: "circle" },
+
+        opacity: {
+            value: 0.15,
+            random: true,
+            animation: {
+                enable: true,
+                speed: 0.3,
+                minimumValue: 0.05
+            }
+        },
+
+        size: {
+            value: 3,
+            random: { enable: true, minimumValue: 0.8 }
+        },
+
+        move: {
+            enable: true,
+            speed: 0.3,
+            random: true,
+            direction: "none",
+            straight: false,
+            outModes: { default: "out" }
+        },
+
+        links: { enable: false }
+    },
+
+    interactivity: {
+        events: {
+            onHover: { enable: false },
+            onClick: { enable: false }
+        }
+    },
+
+    detectRetina: true
+});
+</script>
+
+
+</body>
+</html>

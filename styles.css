@@ -1,0 +1,1865 @@
+/* ===========================
+   TIPOGRAFÍA GLOBAL
+   =========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background: var(--dark);
+    font-family: var(--font);
+    color: #fff;
+    min-height: 100vh;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+/* 
+   CONTENEDOR GLOBAL
+   */
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+/* 
+   SCROLLBAR PERSONALIZADA
+   */
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #caa04f;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #1b1d27;
+}
+/* 
+   HEADER
+  */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: rgba(16, 17, 26, 0.7);
+    backdrop-filter: blur(18px);
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(202,160,79,0.25);
+    transition: 0.3s ease-in-out;
+}
+
+/* Efecto al hacer scroll */
+header.scrolled {
+    background: rgba(10, 12, 18, 0.9);
+    padding: 12px 40px;
+    border-bottom-color: rgba(202,160,79,0.5);
+}
+
+/* 
+   NAV
+  */
+
+nav a {
+    margin-left: 25px;
+    color: #e5e5e5;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #caa04f;
+    border-bottom: 2px solid #caa04f;
+    padding-bottom: 3px;
+}
+/* 
+   TARJETAS (CARDS)
+  */
+
+.card {
+    background: #14151f;
+    padding: 35px;
+    border-radius: 14px;
+    margin: 40px auto;
+    box-shadow: 0 6px 25px rgba(0,0,0,0.3);
+    border: 1px solid #232531;
+    animation: fadeIn 0.7s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.card h2 {
+    color: #caa04f;
+    margin-bottom: 15px;
+    font-size: 1.8rem;
+}
+/*
+   BOTONES
+  */
+
+.btn,
+.btn-secondary {
+    border: none;
+    cursor: pointer;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    margin-top: 12px;
+    transition: 0.25s;
+}
+
+/* Botón principal */
+.btn {
+    background: #caa04f;
+    color: #000;
+}
+
+.btn:hover {
+    background: #dfb866;
+    transform: translateY(-2px);
+}
+
+.btn, .btn-generar, .btn-mostrar, .btn-copiar {
+    position: relative;
+    overflow: hidden;
+}
+
+.btn::after,
+.btn-generar::after,
+.btn-mostrar::after,
+.btn-copiar::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 120%;
+    height: 100%;
+    background: linear-gradient(120deg, transparent, rgba(255,255,255,0.25), transparent);
+    transition: 0.4s;
+}
+
+.btn:hover::after,
+.btn-generar:hover::after,
+.btn-mostrar:hover::after,
+.btn-copiar:hover::after {
+    left: 100%;
+}
+
+/* 
+   INPUTS / CAMPOS
+  */
+
+input,
+textarea {
+    width: 100%;
+    background: #1b1d27;
+    border: 1px solid #2f3242;
+    color: #e8e8e8;
+    padding: 14px;
+    border-radius: 8px;
+    margin: 12px 0;
+    transition: 0.3s;
+    font-size: 1rem;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: #caa04f;
+    box-shadow: 0 0 8px rgba(202,160,79,0.4);
+}
+
+textarea {
+    resize: vertical;
+    min-height: 140px;
+}
+/* 
+   SECCIÓN HERO
+   */
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 60px;
+    padding: 40px 20px;
+    gap: 40px;
+}
+
+.hero-text {
+    max-width: 55%;
+    animation: fadeIn 1s ease;
+}
+
+.hero-text h2 {
+    font-size: 2.5rem;
+    color: #caa04f;
+    margin-bottom: 15px;
+}
+
+.hero-text p {
+    font-size: 1.15rem;
+    color: #d4d4d4;
+    margin-bottom: 20px;
+}
+
+/* Botón destacado */
+.hero-btn {
+    font-size: 1.2rem;
+    padding: 15px 35px;
+}
+
+/* 
+   FIGURA 3D DECORATIVA
+  */
+
+.hero-graphic {
+    width: 350px;
+    height: 350px;
+    background: linear-gradient(135deg, #caa04f, #6b5327);
+    border-radius: 30% 70% 70% 30% / 40% 30% 70% 60%;
+    box-shadow: 0 0 60px rgba(202,160,79,0.35);
+    animation: float 5s infinite ease-in-out;
+}
+
+@keyframes float {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-18px); }
+    100% { transform: translateY(0); }
+}
+
+/*
+   LISTAS PROFESIONALES
+   */
+
+.list li {
+    margin-bottom: 10px;
+    padding-left: 18px;
+    position: relative;
+}
+
+.list li::before {
+    content: "";
+    width: 8px;
+    height: 8px;
+    background: #caa04f;
+    border-radius: 50%;
+    position: absolute;
+    left: 0;
+    top: 8px;
+}
+
+/* Comentarios — estilo profesional */
+#lista-comentarios .comentario {
+  background: linear-gradient(180deg,#101216,#121218);
+  border-left: 3px solid rgba(202,160,79,0.9);
+  padding: 14px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+#lista-comentarios .comentario p {
+  margin: 0;
+  color: #e6eef8;
+  white-space: pre-wrap;
+}
+
+.comment-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.comment-controls button {
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.comment-controls .btn-edit { background:#3f444a; color:#fff; }
+.comment-controls .btn-delete { background:#b91c1c; color:#fff; }
+
+#lista-comentarios .editing {
+  background: linear-gradient(180deg,#0f1720,#0d1116);
+  border-left-color: #ffd27a;
+}
+
+.edit-textarea {
+  width: 100%;
+  min-height: 80px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(255,255,255,0.06);
+  background: #0b0d10;
+  color: #e6eef8;
+  resize: vertical;
+}
+
+/* 
+   ESTILO PROFESIONAL PARA OPINIONES
+  */
+
+.comment-box {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+#comment-input {
+    width: 100%;
+    min-height: 120px;
+    padding: 15px;
+    background: #11131b;
+    border: 1px solid #2a2d38;
+    border-radius: 10px;
+    color: #e3e3e3;
+    outline: none;
+    font-size: 1rem;
+    resize: vertical;
+    transition: all .3s ease;
+}
+
+#comment-input:focus {
+    border-color: #caa04f;
+    box-shadow: 0 0 8px rgba(202, 160, 79, 0.5);
+}
+
+#btn-add {
+    align-self: flex-end;
+}
+
+.counter-title {
+    margin-top: 25px;
+    margin-bottom: 10px;
+    color: #caa04f;
+    font-size: 1.2rem;
+}
+
+
+/* LISTA DE COMENTARIOS */
+.comment-list {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+/* TARJETA DE COMENTARIO */
+.comment-card {
+    background: #141722;
+    border: 1px solid #262a36;
+    padding: 18px 20px;
+    border-radius: 12px;
+    color: #e3e3e3;
+    position: relative;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.35);
+    animation: fadeIn 0.3s ease;
+}
+
+/* ANIMACIÓN DE APARICIÓN */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* BOTONES DEL COMENTARIO */
+.comment-actions {
+    margin-top: 15px;
+    display: flex;
+    gap: 12px;
+}
+
+.comment-btn {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s ease;
+    font-size: 0.9rem;
+}
+
+/* Editar */
+.comment-btn.edit {
+    background: #4058ff;
+    color: white;
+}
+
+.comment-btn.edit:hover {
+    background: #2c3fcc;
+}
+
+/* Eliminar */
+.comment-btn.delete {
+    background: #d64545;
+    color: white;
+}
+
+.comment-btn.delete:hover {
+    background: #b83232;
+}
+
+/* Guardar */
+.comment-btn.save {
+    background: #3ea76a;
+    color: white;
+}
+
+.comment-btn.save:hover {
+    background: #2d8b54;
+}
+
+/* Cancelar */
+.comment-btn.cancel {
+    background: #777;
+    color: white;
+}
+
+.comment-btn.cancel:hover {
+    background: #555;
+}
+
+
+/* TEXAREA EDITABLE EN MODO EDICIÓN */
+.edit-area {
+    width: 100%;
+    min-height: 90px;
+    padding: 10px;
+    margin-top: 10px;
+    background: #1b1e2a;
+    color: #fff;
+    border: 1px solid #33384a;
+    border-radius: 8px;
+    resize: vertical;
+}
+
+.botones {
+    margin-top: 25px;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.btn-generar,
+.btn-copiar {
+    padding: 14px 28px;
+    font-size: 1.1rem;
+    border-radius: 12px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+/* Botón dorado principal */
+.btn-generar {
+    background: linear-gradient(135deg, #caa04f, #e5c06a);
+    color: #000;
+    box-shadow: 0 4px 12px rgba(202,160,79,0.4);
+}
+
+.btn-generar:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(202,160,79,0.7);
+}
+
+/* Botón secundario para copiar */
+.btn-copiar {
+    background: #2c2c38;
+    color: #e5e5e5;
+    border: 2px solid #caa04f;
+}
+
+.btn-copiar:hover {
+    background: #3a3a47;
+    transform: translateY(-3px);
+}
+
+.botones {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+/* Botón principal pequeño */
+.btn-generar {
+    padding: 10px 18px;
+    font-size: 1rem;
+    border-radius: 10px;
+    font-weight: bold;
+    background: linear-gradient(135deg, #caa04f, #e5c06a);
+    border: none;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-generar:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(202,160,79,0.5);
+}
+
+/* Mostrar contraseña */
+.btn-mostrar {
+    padding: 10px 18px;
+    font-size: 1rem;
+    border-radius: 10px;
+    background: #2c2c38;
+    border: 2px solid #caa04f;
+    color: #caa04f;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-mostrar:hover {
+    background: #3a3a47;
+    transform: translateY(-3px);
+}
+
+/* Copiar contraseña */
+.btn-copiar {
+    padding: 10px 18px;
+    font-size: 1rem;
+    border-radius: 10px;
+    background: #1f1f2b;
+    border: 2px solid #5f5f75;
+    color: #e5e5e5;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-copiar:hover {
+    background: #29293b;
+    transform: translateY(-3px);
+}
+
+/* Caja del resultado */
+.resultado-box {
+    width: 100%;
+    max-width: 350px;  /* más pequeño */
+    margin: 20px auto;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+#resultado {
+    flex: 1;
+    padding: 10px 14px;
+    font-size: 16px;
+    border-radius: 8px;
+
+    background: #0f1218 !important;   /* Forzamos fondo oscuro */
+    color: #e8e8e8 !important;        /* Forzamos texto claro */
+
+    border: 1px solid #2f3242;
+    letter-spacing: 1.5px;
+    transition: 0.2s;
+}
+
+#resultado:focus {
+    border-color: #caa04f !important;
+    box-shadow: 0 0 8px rgba(202,160,79,0.3);
+}
+
+
+/*
+   BARRA DE FORTALEZA MEJORADA
+   */
+
+.fortaleza {
+    width: 100%;
+    height: 12px;
+    background: #e0e0e0;
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 15px 0;
+    box-shadow: inset 0 0 5px rgba(0,0,0,0.2);
+}
+
+#strength-bar {
+    height: 100%;
+    width: 0%;
+    background: #d64545;
+    border-radius: 20px;
+    transition: width 0.4s ease, background 0.4s ease;
+}
+
+#strength-text {
+    font-weight: bold;
+    text-align: center;
+    margin-top: 5px;
+}
+
+/*
+       SLIDER MODERNO
+*/
+#pwd-length {
+    width: 100%;
+    appearance: none;
+    height: 8px;
+    background: #ddd;
+    border-radius: 10px;
+    outline: none;
+    transition: background 0.3s;
+}
+
+#pwd-length:hover {
+    background: #c9c9c9;
+}
+
+#pwd-length::-webkit-slider-thumb {
+    appearance: none;
+    width: 18px;
+    height: 18px;
+    background: #4a90e2;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#pwd-length::-webkit-slider-thumb:hover {
+    transform: scale(1.15);
+    background: #3a78bd;
+}
+/* Track del slider (barra) */
+#pwd-length {
+    background: linear-gradient(90deg, #caa04f, #7a622d);
+    height: 10px;
+    border-radius: 10px;
+    outline: none;
+    transition: 0.3s ease-in-out;
+}
+
+/* Pulgar (thumb) del slider */
+#pwd-length::-webkit-slider-thumb {
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    background: #caa04f;
+    border-radius: 50%;
+    cursor: pointer;
+    border: 2px solid #ffffff;
+    box-shadow: 0 0 10px rgba(202,160,79,0.6);
+    transition: 0.25s ease;
+}
+
+/* Hover del thumb */
+#pwd-length::-webkit-slider-thumb:hover {
+    transform: scale(1.18);
+    box-shadow: 0 0 15px rgba(202,160,79,0.9);
+}
+
+/* Efecto cuando arrastras */
+#pwd-length:active::-webkit-slider-thumb {
+    transform: scale(1.25);
+    box-shadow: 0 0 18px rgba(255,214,130,1);
+}
+
+/* 
+      SWITCHES iOS PREMIUM
+*/
+
+.opciones label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 16px;
+    font-weight: 500;
+    color: #dcdcdc;
+    cursor: pointer;
+    padding: 6px 0;
+}
+
+/* Contenedor del switch */
+.opciones .switch {
+    position: relative;
+    width: 48px;
+    height: 26px;
+    background: #1b1d26;
+    border-radius: 20px;
+    transition: 0.3s ease;
+    box-shadow: inset 0 0 8px rgba(0,0,0,0.4);
+}
+
+/* Ocultar el checkbox original */
+.opciones input[type="checkbox"] {
+    opacity: 0;
+    width: 0;
+    height: 0;
+    position: absolute;
+}
+
+/* El círculo que se desliza */
+.opciones .switch::before {
+    content: "";
+    position: absolute;
+    width: 22px;
+    height: 22px;
+    background: #ffffff;
+    border-radius: 50%;
+    top: 2px;
+    left: 2px;
+    transition: 0.3s ease;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.4);
+}
+
+/* Activado */
+.opciones input[type="checkbox"]:checked + .switch {
+    background: #4a90e2;
+}
+
+/* Movimiento del deslizador */
+.opciones input[type="checkbox"]:checked + .switch::before {
+    transform: translateX(22px);
+}
+
+
+@keyframes bounceSwitch {
+    0%   { transform: translateX(0); }
+    60%  { transform: translateX(24px); }
+    100% { transform: translateX(22px); }
+}
+
+/* Glow dorado al activar */
+.opciones input[type="checkbox"]:checked {
+    box-shadow: 0 0 8px rgba(202,160,79,0.7);
+}
+
+.opciones input[type="checkbox"]:checked::before {
+    box-shadow: 0 0 8px rgba(255,230,150,0.9);
+}
+/* Caja del resultado más compacta y profesional */
+.resultado-box {
+    width: 100%;
+    max-width: 480px;       
+    margin: 20px auto;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#resultado {
+    flex: 1;
+    padding: 10px 14px;     
+    font-size: 16px;       
+    border-radius: 8px;
+    border: 2px solid #c5c5c5;
+    background: #f8f8f8;
+    outline: none;
+    transition: 0.2s;
+}
+
+#resultado:focus {
+    border-color: #4f8cff;
+    background: #fff;
+    box-shadow: 0 0 6px rgba(79, 140, 255, 0.3);
+}
+
+/* Ocultar completamente los checkboxes */
+.opciones label input[type="checkbox"] {
+    display: none;
+}
+
+/* Ocultar también el texto de esos labels */
+.opciones label {
+    font-size: 0;
+    height: 0;
+    overflow: hidden;
+    padding: 0;
+    margin: 0;
+}
+
+/*
+   FONDO ANIMADO
+  */
+
+body {
+    background: linear-gradient(135deg, #0d0f15, #1d1f29, #0e0f18);
+    background-size: 400% 400%;
+    animation: gradientMove 18s ease infinite;
+    color: #e8e8e8;
+    line-height: 1.6;
+}
+
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Brillo dorado suave alrededor del contenido */
+main, header, footer {
+    animation: goldGlow 5s ease-in-out infinite;
+}
+
+@keyframes goldGlow {
+    0% { box-shadow: 0 0 5px rgba(202,160,79,0.1); }
+    50% { box-shadow: 0 0 16px rgba(202,160,79,0.35); }
+    100% { box-shadow: 0 0 5px rgba(202,160,79,0.1); }
+}
+
+/*
+   FONDO ANIMADO GLOBAL
+*/
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    background: radial-gradient(circle at 30% 20%, rgba(202,160,79,0.18), transparent 40%),
+                radial-gradient(circle at 70% 80%, rgba(255,230,150,0.12), transparent 45%),
+                #0d0f15;
+    animation: fondoMover 18s ease-in-out infinite alternate;
+}
+
+@keyframes fondoMover {
+    0% {
+        filter: hue-rotate(0deg) brightness(1);
+    }
+    50% {
+        filter: hue-rotate(25deg) brightness(1.15);
+    }
+    100% {
+        filter: hue-rotate(-25deg) brightness(1);
+    }
+}
+
+/* 
+    TARJETAS GLASS 
+*/
+.container-pass,
+.opciones,
+.resultado-box {
+    background: rgba(16, 17, 26, 0.45);
+    backdrop-filter: blur(14px);
+    border: 1px solid rgba(202,160,79,0.25);
+    box-shadow: 0 0 22px rgba(0,0,0,0.4), inset 0 0 12px rgba(255,255,255,0.05);
+    border-radius: 16px;
+    padding: 20px;
+    animation: fadeInUp 0.7s ease forwards;
+    opacity: 0;
+    transform: translateY(20px);
+}
+
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* 
+  ILUMINACIÓN DORADA GLOBAL
+ */
+* {
+    position: relative;
+}
+
+*:hover {
+    transition: 0.25s ease-out;
+}
+
+*:hover:not(input):not(textarea):not(button):not(label):not(.switch)::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    pointer-events: none;
+    box-shadow: 0 0 14px rgba(202, 160, 79, 0.25);
+}
+#particles-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    pointer-events: none;
+}
+header h1 {
+    font-size: 2.4rem;
+    letter-spacing: 2px;
+    font-weight: 700;
+    margin: 0;
+    background: linear-gradient(90deg, #caa04f, #ffffff, #caa04f);
+    background-size: 200% auto;
+    color: transparent;
+    -webkit-background-clip: text;
+    background-clip: text;
+    animation: shineText 6s linear infinite;
+    text-shadow: 0 0 10px rgba(202, 160, 79, 0.25);
+}
+
+@keyframes shineText {
+    0% { background-position: 0% center; }
+    100% { background-position: 200% center; }
+}
+
+/* FOOTER PREMIUM */
+.footer-premium {
+    width: 100%;
+    padding: 40px 0;
+    background: rgba(10, 12, 18, 0.92);
+    backdrop-filter: blur(8px);
+    border-top: 1px solid rgba(255, 255, 255, 0.07);
+    box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.4);
+    color: #e0e0e0;
+    text-align: center;
+    margin-top: 60px;
+}
+
+.footer-content {
+    max-width: 800px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+.footer-title {
+    font-size: 1.8rem;
+    letter-spacing: 3px;
+    color: #caa04f;
+    margin-bottom: 10px;
+}
+
+.footer-desc {
+    font-size: 1rem;
+    color: #bbbbbb;
+    margin-bottom: 18px;
+}
+
+.footer-credits {
+    font-size: 0.9rem;
+    color: #d4d4d4;
+    margin-bottom: 10px;
+}
+
+.footer-dedication {
+    font-size: 0.85rem;
+    color: #caa04f;
+    font-style: italic;
+}
+
+.contacto-personas {
+    margin-top: 40px;
+    padding: 30px;
+    background: rgba(15,15,25,0.6);
+    border-radius: 12px;
+    backdrop-filter: blur(6px);
+}
+
+.contacto-personas h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #caa04f;
+    font-size: 1.8rem;
+}
+
+.contact-card {
+    background: #141722;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    border: 1px solid #2a2d38;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.35);
+    transition: 0.25s ease;
+}
+
+.contact-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 20px rgba(202,160,79,0.4);
+}
+
+.contact-card h3 {
+    color: #e6e6e6;
+    margin-bottom: 10px;
+}
+
+.contact-card p {
+    margin: 6px 0;
+    color: #d4d4d4;
+    font-size: 1rem;
+}
+
+/*
+   ESTILO ESPECIAL PARA CONTACTO
+ */
+
+.contacto-container {
+    max-width: 900px;
+    margin: 120px auto 60px;
+    padding: 25px;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(8px);
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.contacto-container h2 {
+    text-align: center;
+    font-size: 2.3rem;
+    color: #caa04f;
+    margin-bottom: 25px;
+}
+
+.contacto-item {
+    background: rgba(0, 0, 0, 0.25);
+    padding: 18px 20px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    transition: 0.2s ease;
+    border-left: 4px solid #caa04f;
+}
+
+.contacto-item:hover {
+    transform: translateX(5px);
+    background: rgba(0, 0, 0, 0.45);
+}
+
+.contacto-item h3 {
+    margin: 0;
+    color: #ffffff;
+    font-size: 1.4rem;
+}
+
+.contact-links {
+    margin-top: 6px;
+    font-size: 1rem;
+}
+
+.contact-links a {
+    color: #caa04f;
+    text-decoration: none;
+    display: block;
+    margin-top: 3px;
+    transition: color 0.2s;
+}
+
+.contact-links a:hover {
+    color: #ffdd8b;
+    text-decoration: underline;
+}
+
+/* Paginación */
+#pagination {
+    margin-top: 20px;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+.page-btn {
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.25);
+    color: white;
+    padding: 6px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.page-btn:hover {
+    background: rgba(255,255,255,0.25);
+}
+
+.page-btn.active {
+    background: #006eff;
+    border-color: #006eff;
+}
+
+/* Animación de entrada */
+.fade-in {
+    animation: fadeIn 0.3s ease;
+}
+
+/* 
+   ESTILO PREMIUM PARA OPINIONES
+*/
+
+/* Caja de cada comentario */
+.comment-item {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(12px);
+    padding: 18px;
+    border-radius: 14px;
+    border: 1px solid rgba(255,255,255,0.08);
+    margin-bottom: 14px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.comment-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.45);
+}
+
+/* Nombre */
+.comment-name-display {
+    font-weight: 700;
+    font-size: 17px;
+    margin-bottom: 6px;
+    color: #ffd37f;
+}
+
+/* Texto */
+.comment-text {
+    font-size: 15px;
+    color: #e6e6e6;
+    line-height: 1.4;
+}
+
+/* Fecha */
+.comment-date {
+    font-size: 13px;
+    margin-top: 8px;
+    opacity: 0.65;
+}
+
+/* Contenedor de botones */
+.comment-actions {
+    margin-top: 12px;
+    display: flex;
+    gap: 8px;
+}
+
+/* Botones premium */
+.btn-small {
+    padding: 6px 12px;
+    border-radius: 8px;
+    border: none;
+    font-size: 14px;
+    cursor: pointer;
+    transition: .25s;
+    color: white;
+}
+
+.btn-edit {
+    background: #3b82f6;
+}
+
+.btn-edit:hover {
+    background: #2563eb;
+}
+
+.btn-delete {
+    background: #ef4444;
+}
+
+.btn-delete:hover {
+    background: #dc2626;
+}
+
+/* Paginación */
+.pagination {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.page-btn {
+    padding: 8px 14px;
+    background: rgba(255,255,255,0.08);
+    color: white;
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 10px;
+    cursor: pointer;
+    transition: .25s;
+}
+
+.page-btn:hover {
+    background: rgba(255,255,255,0.18);
+}
+
+.page-btn.active {
+    background: #ffd37f;
+    color: black;
+    font-weight: bold;
+}
+
+/* Animación al aparecer comentario */
+@keyframes fadeInComment {
+    0% {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.comment-item {
+    animation: fadeInComment 0.35s ease;
+}
+
+/* Animación al editar */
+.comment-item.edited {
+    animation: highlightEdited 1s ease;
+}
+
+@keyframes highlightEdited {
+    0%   { background: rgba(255,224,150,0.4); }
+    100% { background: rgba(255,255,255,0.08); }
+}
+
+/* Animación al eliminar */
+.comment-item.removed {
+    animation: fadeOutComment 0.4s ease forwards;
+}
+
+@keyframes fadeOutComment {
+    0% { opacity: 1; transform: scale(1); }
+    100% { opacity: 0; transform: scale(0.9); }
+}
+
+/* Contenedor general */
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 25px;
+    border-radius: 18px;
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    margin-top: 40px;
+}
+
+/* Caja de escribir comentario */
+.comment-box {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.comment-box input,
+.comment-box textarea {
+    width: 100%;
+    padding: 14px;
+    font-size: 1rem;
+    background: rgba(0,0,0,0.25);
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 8px;
+    color: white;
+    outline: none;
+}
+
+.comment-box input:focus,
+.comment-box textarea:focus {
+    border-color: #caa04f;
+}
+
+.comment-box textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+/* Botón publicar */
+#btn-add {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    background: #caa04f;
+    color: #000;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.2s;
+}
+#btn-add:hover {
+    background: #e2bb6b;
+}
+
+/* Lista de comentarios */
+.comment-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Cada comentario */
+.comment-item {
+    background: rgba(255,255,255,0.07);
+    padding: 18px;
+    border-radius: 14px;
+    border: 1px solid rgba(255,255,255,0.12);
+    backdrop-filter: blur(6px);
+    animation: fadeIn 0.3s ease;
+}
+
+.comment-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+}
+
+.comment-name {
+    font-weight: bold;
+    font-size: 1.1rem;
+    color: #caa04f;
+    text-transform: capitalize;
+}
+
+.comment-date {
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+.comment-text {
+    margin: 10px 0;
+    font-size: 1rem;
+    line-height: 1.4rem;
+}
+
+/* Botones de acción */
+.comment-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-small {
+    padding: 8px 14px;
+    font-size: 0.9rem;
+    border-radius: 8px;
+    cursor: pointer;
+    border: none;
+    transition: 0.2s;
+}
+
+/* Editar */
+.btn-edit {
+    background: #5fa8f0;
+    color: white;
+}
+.btn-edit:hover {
+    background: #88c2ff;
+}
+
+/* Eliminar */
+.btn-delete {
+    background: #e45b5b;
+    color: white;
+}
+.btn-delete:hover {
+    background: #ff7c7c;
+}
+
+/* Paginación */
+#pagination {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin-top: 25px;
+}
+
+.page-btn {
+    padding: 8px 14px;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 6px;
+    cursor: pointer;
+    color: white;
+    transition: 0.2s;
+}
+
+.page-btn:hover {
+    background: rgba(255,255,255,0.15);
+}
+
+.page-btn.active {
+    background: #caa04f;
+    color: #000;
+    font-weight: bold;
+}
+
+/* Animación */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Caja donde se escribe */
+.comment-box {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    padding: 20px;
+    border-radius: 14px;
+    backdrop-filter: blur(10px);
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Nombre con estilo de etiqueta pequeña */
+.comment-name {
+    background: rgba(255, 210, 100, 0.15);
+    padding: 3px 8px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 12px;
+    color: #ffd88a;
+    display: inline-block;
+}
+.comment-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 4px;
+}
+
+
+
+/* Área de lista de comentarios */
+.comment-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Tarjeta de cada comentario */
+.comment-item {
+    padding: 18px;
+    background: rgba(255, 255, 255, 0.07);
+    border-radius: 14px;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    backdrop-filter: blur(12px);
+    transition: 0.25s ease;
+}
+
+.comment-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 20px rgba(255,255,255,0.08);
+}
+
+/* Encabezado con nombre y fecha */
+.comment-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+}
+
+.comment-name {
+    font-weight: bold;
+    color: #f7c76a;
+    font-size: 16px;
+}
+
+.comment-date {
+    font-size: 13px;
+    color: #ccc;
+}
+
+/* Texto */
+.comment-text {
+    font-size: 15px;
+    line-height: 1.4;
+    color: #eaeaea;
+    margin-bottom: 12px;
+}
+
+/* Botones */
+.comment-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-small {
+    padding: 6px 12px;
+    font-size: 13px;
+    border-radius: 8px;
+    cursor: pointer;
+    border: none;
+    transition: 0.2s;
+}
+
+.btn-edit {
+    background: #3e8cff;
+    color: white;
+}
+
+.btn-edit:hover {
+    background: #1a6ceb;
+}
+
+.btn-delete {
+    background: #ff4444;
+    color: white;
+}
+
+.btn-delete:hover {
+    background: #d62828;
+}
+
+/* Animación */
+.fade-in {
+    animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Paginación */
+.pagination {
+    margin-top: 25px;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+.page-btn {
+    padding: 8px 14px;
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.22);
+    color: #fff;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.page-btn:hover {
+    background: rgba(255,255,255,0.20);
+}
+
+.page-btn.active {
+    background: #f7c76a;
+    color: #000;
+    font-weight: bold;
+}
+
+/* Fondo con textura digital */
+body {
+    margin: 0;
+    padding: 0;
+    background: radial-gradient(circle at top, #0a0a0f 0%, #050508 40%, #010103 100%);
+    font-family: "Poppins", sans-serif;
+    overflow: hidden;
+    position: relative;
+}
+
+/* Partículas */
+#particles-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -10;
+}
+
+/* Escudos holográficos */
+.shields .shield {
+    position: fixed;
+    width: 180px;
+    opacity: 0.06;
+    filter: drop-shadow(0 0 12px #d4af37);
+}
+
+.s1 {
+    top: 15%;
+    left: 10%;
+    animation: float1 18s linear infinite;
+}
+
+.s2 {
+    top: 60%;
+    left: 70%;
+    animation: float2 22s linear infinite;
+}
+
+.s3 {
+    top: 40%;
+    left: 30%;
+    animation: float3 25s linear infinite;
+}
+
+@keyframes float1 {
+    0% { transform: translateY(0px) rotate(0deg);}
+    50% { transform: translateY(-35px) rotate(10deg);}
+    100% { transform: translateY(0px) rotate(0deg);}
+}
+
+@keyframes float2 {
+    0% { transform: translateY(0px) rotate(0deg);}
+    50% { transform: translateY(25px) rotate(-12deg);}
+    100% { transform: translateY(0px) rotate(0deg);}
+}
+
+@keyframes float3 {
+    0% { transform: translateY(0px);}
+    50% { transform: translateY(-45px);}
+    100% { transform: translateY(0px);}
+}
+
+/* Contenido principal */
+.center-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+/* Logo PROTEGO con tipografía*/
+.logo {
+    font-size: 5.2rem;
+    font-weight: 800;
+    letter-spacing: 6px;
+    font-family: "Cinzel", serif;
+    background: linear-gradient(90deg, #b68b23, #f3d37c, #b68b23);
+    -webkit-background-clip: text;
+    color: transparent;
+    background-size: 200%;
+    animation: shine 4s infinite, fadeIn 2s ease;
+}
+
+@keyframes shine {
+    0% { background-position: 0%; }
+    50% { background-position: 100%; }
+    100% { background-position: 0%; }
+}
+
+/* Subtítulo */
+.subtitle {
+    font-size: 1.4rem;
+    color: #d4af37;
+    opacity: 0;
+    animation: fadeUp 2s ease 1s forwards;
+}
+
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Botón */
+.btn-enter {
+    display: inline-block;
+    margin-top: 40px;
+    padding: 15px 50px;
+    font-size: 1.3rem;
+    background: linear-gradient(90deg, #d4af37, #f1c94a);
+    color: #1a1a1a;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 45px;
+    box-shadow: 0 0 25px rgba(212,175,55,0.45);
+    opacity: 0;
+    animation: fadeUp 2s ease 1.7s forwards;
+    transition: 0.3s;
+}
+
+.btn-enter:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 35px rgba(212,175,55,0.75);
+}
+
+/* Fade general */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Fondo principal */
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #07090f, #0c0f1a, #131622);
+    font-family: 'Montserrat', sans-serif;
+    overflow: hidden;
+}
+
+/* Oscurecimiento elegante */
+.bg-overlay {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at center, rgba(0,0,0,0.4), rgba(0,0,0,0.85));
+    z-index: -3;
+}
+
+/* Luz suave detrás del título */
+.light-glow {
+    position: fixed;
+    top: 40vh;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 450px;
+    height: 450px;
+    background: radial-gradient(circle, rgba(255,215,140,0.25), rgba(0,0,0,0));
+    filter: blur(70px);
+    z-index: -2;
+    opacity: 0.7;
+}
+
+/* Íconos flotando */
+.floating-icons {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.icon-small {
+    position: absolute;
+    width: 45px;
+    opacity: 0.07;
+    animation: floatIcon 10s infinite ease-in-out;
+    filter: grayscale(100%) brightness(1.5);
+}
+
+.icon-small:nth-child(1) { top: 20%; left: 10%; animation-delay: 0s; }
+.icon-small:nth-child(2) { top: 65%; left: 80%; animation-delay: 2s; }
+.icon-small:nth-child(3) { top: 40%; left: 55%; animation-delay: 4s; }
+
+@keyframes floatIcon {
+    0% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-15px) rotate(6deg); }
+    100% { transform: translateY(0px) rotate(0deg); }
+}
+
+/* CONTENIDO */
+.hero-container {
+    text-align: center;
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    color: #fff;
+    animation: fadeIn 1.4s ease;
+}
+
+/* PROTEGO */
+.hero-title {
+    font-family: 'Cinzel', serif;
+    font-size: 5rem;
+    font-weight: 900;
+    margin: 0;
+    letter-spacing: 4px;
+    color: #f4d48c;
+    text-shadow: 0 0 20px rgba(244,212,140,0.3);
+    animation: slideDown 1.6s ease;
+}
+
+/* Subtitulo */
+.hero-subtitle {
+    margin-top: 10px;
+    font-size: 1.4rem;
+    opacity: 0.85;
+    letter-spacing: 1px;
+    animation: fadeIn 2s ease;
+}
+
+/* Botón */
+.hero-btn {
+    margin-top: 40px;
+    padding: 15px 45px;
+    font-size: 1.3rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 45px;
+    cursor: pointer;
+    background: linear-gradient(135deg, #f4d48c, #e4be75);
+    color: #131313;
+    transition: 0.25s ease;
+    animation: fadeIn 2.4s ease;
+}
+
+.hero-btn:hover {
+    transform: scale(1.06);
+    background: linear-gradient(135deg, #ffe9bf, #f6cf8e);
+}
+
+/* Animaciones */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideDown {
+    from { transform: translateY(-30px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+/* Partículas */
+#particles-bg {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -4;
+}
+
+html, body {
+    height: auto !important;
+    overflow-y: auto !important;
+}
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 999;
+    background: rgba(0, 0, 0, 0.35);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+}                                                                                                     
+
+.logo-mini {
+    font-family: "Cinzel", serif;
+    font-size: 1.8rem;
+    font-weight: 900;
+    letter-spacing: 3px;
+    color: var(--gold);
+}
+
+.menu a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: var(--gold2);
+    font-size: 1rem;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.menu a:hover {
+    color: var(--gold);
+    text-shadow: 0 0 10px var(--gold);
+}
